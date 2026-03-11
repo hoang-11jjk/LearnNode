@@ -1,0 +1,24 @@
+{
+  "name": "nodejs",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "nodeJs",
+    "express"
+  ],
+  "homepage": "https://github.com/hoang-11jjk/LearnNode#readme",
+  "bugs": {
+    "url": "https://github.com/hoang-11jjk/LearnNode/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hoang-11jjk/LearnNode.git"
+  },
+  "license": "ISC",
+  "author": "catCode",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
